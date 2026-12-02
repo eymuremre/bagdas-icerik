@@ -82,7 +82,8 @@ mağaza ekran görüntüsü, altında ikon + ad + kısa açıklama + "İndir" / 
 hiç görünmez. Dosyalar bu depodaki `oyunlarimiz/` klasöründedir:
 - ikonlar: 256×256 PNG, köşeleri yuvarlatılmış uygulama ikonu;
 - mağaza ekran görüntüleri: oyunun App Store'daki **ilk** görüntüsü, **540 px genişlikte JPG (~%82 kalite)**, her biri
-  hedef ≤250 KB (en çok 512 KB, en çok 2048 px). Kartta görüntünün üst kısmı gösterilir (üstten-ortadan kırpılır).
+  hedef ≤250 KB (en çok 512 KB, en çok 2048 px). Kartta görüntü varsayılan olarak **kırpılmadan bütün** gösterilir
+  (oranı korunur, görsel alanına sığar, yanlarda kart zemini görünür); istenirse `kirp` alanıyla doldurup kırptırılır.
 
 **İki dilli alanlar (diğer oyunlar da aynı biçimi kullanır).** `ad`, `aciklama`, `app_store_id`, `ikon` ve `gorsel`
 ya düz değerdir (dize / tek dosya kaydı) ya da dil sözlüğüdür: `{"tr": ..., "en": ...}`. Her oyun alan alan önce
@@ -115,6 +116,7 @@ değeri bozuksa öteki dile düşülmez (o alanın "bozuk" kuralı uygulanır). 
 | `sira` | Kartların sırası (küçük sayı önce). Dilsiz. |
 | `ikon` | `{"dosya": "oyunlarimiz/<ad>.png", "sha256", "boyut"}` ya da dil sözlüğü — dosya bu depoda olmalı; sha256 / boyut tutmazsa öğe gösterilmez. |
 | `gorsel` | (İsteğe bağlı) mağaza ekran görüntüsü `{"dosya": "oyunlarimiz/<ad>.jpg", "sha256", "boyut"}` ya da dil sözlüğü. Yoksa / bozuksa kart görselsiz (ikon büyük) gösterilir, öğe gizlenmez. |
+| `kirp` | (İsteğe bağlı) görselin karta yerleşimi: yoksa ya da `"yok"` → görsel **kırpılmadan bütün** gösterilir (varsayılan); `"ust"` / `"orta"` / `"alt"` → görsel alanını doldurur, fazlası o hizadan kırpılır (üst kısmı / ortası / alt kısmı görünür). Geçersiz değer → varsayılan (öğe yine gösterilir). Düz değer ya da dil sözlüğü (ör. `{"tr": "alt", "en": "ust"}`). |
 
 **Durum değerleri**
 - `yayinda` → kartta **"İndir"** düğmesi; "İndir"e ya da kartın görseline dokununca
