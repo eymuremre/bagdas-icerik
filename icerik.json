@@ -1,10 +1,83 @@
 {
  "bicim": 1,
- "icerik_surumu": 1,
+ "icerik_surumu": 3,
  "min_uygulama_build": 0,
  "bolumler": [],
  "gunluk": [],
  "ayarlar": {
   "reklam_kapali": false
- }
+ },
+ "oyunlarimiz": [
+  {
+   "kimlik": "purrfect_sort",
+   "ad": "Purrfect Sort: Luna's Shop",
+   "aciklama": {
+    "tr": "Luna'nın dükkânında rafları düzenle, aynı üç eşyayı eşleştir.",
+    "en": "Tidy the shelves in Luna's shop and match three of the same item."
+   },
+   "app_store_id": "6834770628",
+   "durum": "yayinda",
+   "sira": 1,
+   "ikon": {
+    "dosya": "oyunlarimiz/purrfect_sort.png",
+    "sha256": "7951a7954f851bd378cf0f145187d23a24c6e59d39584892fc78125ba9852fde",
+    "boyut": 114585
+   },
+   "gorsel": {
+    "tr": {
+     "dosya": "oyunlarimiz/purrfect_sort_tr.jpg",
+     "sha256": "ae9108524702dd32bc2a6bc442cd0fd87bfbe1e52b5f49e1831637e86db0b077",
+     "boyut": 123091
+    },
+    "en": {
+     "dosya": "oyunlarimiz/purrfect_sort_en.jpg",
+     "sha256": "0c3fca94f43d0e3c45685fa8703f3bd9ac55a4243750bdfe62316faa153b7d35",
+     "boyut": 119848
+    }
+   }
+  },
+  {
+   "kimlik": "purrfect_pour",
+   "ad": "Purrfect Pour: Cocktail Bar",
+   "aciklama": {
+    "tr": "Bardakları kaydır ve birleştir, Luna'nın sahil barında siparişleri hazırla.",
+    "en": "Slide and merge glasses to fill the orders at Luna's beach bar."
+   },
+   "app_store_id": "6835197478",
+   "durum": "yakinda",
+   "sira": 2,
+   "ikon": {
+    "dosya": "oyunlarimiz/purrfect_pour.png",
+    "sha256": "572a09562e34600ceeec363b186f7b97cd813c5abc732707a2c164f6066472cc",
+    "boyut": 128564
+   },
+   "gorsel": {
+    "dosya": "oyunlarimiz/purrfect_pour.jpg",
+    "sha256": "7fc7c12c0a842bec5ec5b965b1e52f960a476f97ebc96878852156ae65dae939",
+    "boyut": 92346
+   }
+  },
+  {
+   "kimlik": "kelime_bahcesi",
+   "ad": {
+    "tr": "Kelime Bahçesi - Luna",
+    "en": "Word Meadow - Luna"
+   },
+   "aciklama": {
+    "tr": "Harf çarkından kelimeler bul, Luna'nın bahçesinde bulmacaları çöz.",
+    "en": "Find words on the letter wheel and solve puzzles in Luna's garden."
+   },
+   "app_store_id": {
+    "tr": "6829068594",
+    "en": "6829181967"
+   },
+   "durum": "yakinda",
+   "sira": 3,
+   "ikon": {
+    "dosya": "oyunlarimiz/kelime_bahcesi.png",
+    "sha256": "c25ca0b626dda01c2e4e0946dc0e844a07e2515b34073a3fd376c16ed30f7549",
+    "boyut": 79592
+   }
+  }
+ ]
 }
