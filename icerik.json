@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 7,
+ "icerik_surumu": 8,
  "min_uygulama_build": 0,
  "bolumler": [],
  "gunluk": [],
@@ -37,8 +37,8 @@
    },
    "video": {
     "dosya": "oyunlarimiz/purrfect_sort.ogv",
-    "sha256": "98839052d426fd8f9e5264da893d330aac62a4059c35f70daf1af07f062d19f0",
-    "boyut": 976585
+    "sha256": "7655821770616ef7c1e7b78206150b374ad63a4664a25c7f4e9e9596d954aef5",
+    "boyut": 1035430
    }
   },
   {
@@ -99,6 +99,11 @@
      "sha256": "b5e4e16ef2240c0a927c3c744ee8223da93e57c2fedbcbf6b9bab5bd88ebb6be",
      "boyut": 81266
     }
+   },
+   "video": {
+    "dosya": "oyunlarimiz/kelime_bahcesi.ogv",
+    "sha256": "49bd73a9fffda0f6f4bceaf66f6023bf2593ced15f165d24526d70051ac7a83a",
+    "boyut": 699263
    }
   }
  ]
