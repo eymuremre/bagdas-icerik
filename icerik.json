@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 8,
+ "icerik_surumu": 9,
  "min_uygulama_build": 0,
  "bolumler": [],
  "gunluk": [],
@@ -63,8 +63,8 @@
    },
    "video": {
     "dosya": "oyunlarimiz/purrfect_pour.ogv",
-    "sha256": "77422a2dde212c42f37c56b233a6ccc7bcac490cb26c18847a2b157277355a73",
-    "boyut": 1346997
+    "sha256": "29130393372c22aeabd6c0363f694d472fb4a6b4fd626d2d0d2288233632451b",
+    "boyut": 1809570
    }
   },
   {
