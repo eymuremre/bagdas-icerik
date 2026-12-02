@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 4,
+ "icerik_surumu": 5,
  "min_uygulama_build": 0,
  "bolumler": [],
  "gunluk": [],
@@ -52,9 +52,9 @@
     "boyut": 128564
    },
    "gorsel": {
-    "dosya": "oyunlarimiz/purrfect_pour.jpg",
-    "sha256": "7fc7c12c0a842bec5ec5b965b1e52f960a476f97ebc96878852156ae65dae939",
-    "boyut": 92346
+    "dosya": "oyunlarimiz/purrfect_pour_oyun.jpg",
+    "sha256": "2ae5e7fb386670601fc4030cfdc8e634e0b640b6ffb3874d4a5d4a3398fb8e73",
+    "boyut": 130323
    }
   },
   {
