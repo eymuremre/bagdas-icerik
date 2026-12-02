@@ -117,6 +117,7 @@ değeri bozuksa öteki dile düşülmez (o alanın "bozuk" kuralı uygulanır). 
 | `ikon` | `{"dosya": "oyunlarimiz/<ad>.png", "sha256", "boyut"}` ya da dil sözlüğü — dosya bu depoda olmalı; sha256 / boyut tutmazsa öğe gösterilmez. |
 | `gorsel` | (İsteğe bağlı) mağaza ekran görüntüsü `{"dosya": "oyunlarimiz/<ad>.jpg", "sha256", "boyut"}` ya da dil sözlüğü. Yoksa / bozuksa kart görselsiz (ikon büyük) gösterilir, öğe gizlenmez. |
 | `kirp` | (İsteğe bağlı) görselin karta yerleşimi: yoksa ya da `"yok"` → görsel **kırpılmadan bütün** gösterilir (varsayılan); `"ust"` / `"orta"` / `"alt"` → görsel alanını doldurur, fazlası o hizadan kırpılır (üst kısmı / ortası / alt kısmı görünür). Geçersiz değer → varsayılan (öğe yine gösterilir). Düz değer ya da dil sözlüğü (ör. `{"tr": "alt", "en": "ust"}`). |
+| `video` | (İsteğe bağlı) 3-5 sn **sessiz oynanış videosu** `{"dosya": "oyunlarimiz/<ad>.ogv", "sha256", "boyut"}` ya da dil sözlüğü. Yalnız **.ogv (Theora, ses yok)**, en çok **3 MB** (hedef 0,5-1,5 MB, 540 px genişlik, 30 fps, dikey). Kartta görselin yerinde, aynı `kirp` kuralı ve aynı yuvarlak köşelerle döngüde oynar; yalnız ekrandaki kartınki oynar (kaydırınca önceki durur). Yoksa / bozuksa / oynatılamazsa görsel gösterilir, öğe gizlenmez. Gerçek oynanış kaydından kesilir (sinematik / menü / satın alma ekranı değil). |
 
 **Durum değerleri**
 - `yayinda` → kartta **"İndir"** düğmesi; "İndir"e ya da kartın görseline dokununca
@@ -125,13 +126,15 @@ değeri bozuksa öteki dile düşülmez (o alanın "bozuk" kuralı uygulanır). 
 - `gizli` → hiç görünmez (oyunu listeden geçici kaldırmak için).
 - Bağ-Daş'ın kendi kimliği (`6841696549`) yazılsa bile listede gösterilmez.
 - Bozuk öğe (eksik alan, yanlış tip, ikonu inmeyen) tek başına atlanır; diğerleri görünür. İnternet yoksa oyun son
-  indirdiği listeyi, ikonları ve görselleri kullanır.
+  indirdiği listeyi, ikonları, görselleri ve videoları kullanır.
 
 **Yeni oyun eklemek**
 1. Oyunun 1024 px uygulama ikonunu 256×256 PNG'ye küçült (Claude yapar: köşeler iPhone ikonu gibi yuvarlatılır),
    `oyunlarimiz/<ad>.png` olarak bu depoya koy.
 2. Oyunun ilk mağaza ekran görüntüsünü (her dil için) 540 px genişliğe küçültüp JPG (~%82) yap:
    `oyunlarimiz/<ad>_tr.jpg`, `oyunlarimiz/<ad>_en.jpg` (iki dilde aynıysa tek dosya, düz kayıt).
+   (İsteğe bağlı) oynanış videosu: telefon ekran kaydından 3-5 sn oyun alanı kesiti, sessiz Theora:
+   `ffmpeg -ss <başlangıç> -i kayit.mp4 -t 4.5 -an -vf "crop=...,scale=540:-2,fps=30" -c:v libtheora -q:v 7 oyunlarimiz/<ad>.ogv`.
 3. Her dosyanın `sha256` ve `boyut`unu hesapla: `shasum -a 256 oyunlarimiz/<dosya>` ve `stat -f%z oyunlarimiz/<dosya>`.
 4. `oyunlarimiz` listesine yeni öğeyi ekle (`durum`: henüz çıkmadıysa `"yakinda"`), `icerik_surumu`'nu 1 artır.
 5. GitHub Desktop ile commit + push (dosyalar ve `icerik.json` birlikte).
