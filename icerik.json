@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 3,
+ "icerik_surumu": 4,
  "min_uygulama_build": 0,
  "bolumler": [],
  "gunluk": [],
@@ -75,8 +75,8 @@
    "sira": 3,
    "ikon": {
     "dosya": "oyunlarimiz/kelime_bahcesi.png",
-    "sha256": "c25ca0b626dda01c2e4e0946dc0e844a07e2515b34073a3fd376c16ed30f7549",
-    "boyut": 79592
+    "sha256": "57d321aa73a3476dedaf84c8dca2001fa9f7fc03240ce34c1b54c614c7259f1d",
+    "boyut": 134993
    }
   }
  ]
