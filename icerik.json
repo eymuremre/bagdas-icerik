@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "icerik_surumu": 5,
+ "icerik_surumu": 6,
  "min_uygulama_build": 0,
  "bolumler": [],
  "gunluk": [],
@@ -77,6 +77,18 @@
     "dosya": "oyunlarimiz/kelime_bahcesi.png",
     "sha256": "57d321aa73a3476dedaf84c8dca2001fa9f7fc03240ce34c1b54c614c7259f1d",
     "boyut": 134993
+   },
+   "gorsel": {
+    "tr": {
+     "dosya": "oyunlarimiz/kelime_bahcesi_tr.jpg",
+     "sha256": "95983a260b770476f499ef80e85e0e132144faada2a2baaf7c5a484750f57ade",
+     "boyut": 81138
+    },
+    "en": {
+     "dosya": "oyunlarimiz/word_meadow_en.jpg",
+     "sha256": "b5e4e16ef2240c0a927c3c744ee8223da93e57c2fedbcbf6b9bab5bd88ebb6be",
+     "boyut": 81266
+    }
    }
   }
  ]
